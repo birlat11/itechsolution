@@ -27,7 +27,7 @@ a{color:var(--red)}
 .menu-toggle{display:none;place-items:center;width:46px;height:46px;background:#fff;border:1px solid var(--line);border-radius:12px;color:var(--ink);cursor:pointer}
 .call{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
 .call:hover{background:var(--red-dark)}
-.btn-call{display:none}
+.hero-cta .btn-call{display:none}
 
 /* Boutons */
 .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--red);transition:.15s}
@@ -117,7 +117,7 @@ footer h4{color:#fff;margin:0 0 10px}
   .lead{font-size:1.05rem}
   .hero-cta{flex-direction:column}
   .hero-cta .btn{text-align:center;width:100%;padding:14px 22px}
-  .btn-call{display:block}
+  .hero-cta .btn-call{display:block}
   .section-intro{margin-bottom:24px}
   .values{padding:24px 0}
   .values .grid{gap:14px}
