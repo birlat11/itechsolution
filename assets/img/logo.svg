@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" role="img" aria-label="iTech Solutions">
+  <title>iTech Solutions</title>
+  <rect x="2" y="6" width="60" height="60" rx="14" fill="#C8102E"/>
+  <circle cx="22" cy="21" r="4.5" fill="#fff"/>
+  <rect x="17.5" y="30" width="9" height="24" rx="2" fill="#fff"/>
+  <path d="M34 30h18v7H44v17h-8z" fill="#fff"/>
+  <text x="76" y="36" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#16181D" letter-spacing="-0.5">iTech</text>
+  <text x="76" y="60" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#C8102E" letter-spacing="2.5">SOLUTIONS</text>
+</svg>
