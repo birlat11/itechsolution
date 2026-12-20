@@ -32,7 +32,7 @@ def mark(red="#C8102E"):
   <circle cx="17" cy="46" r="3.2" fill="#fff"/>
   <circle cx="47" cy="37" r="3.2" fill="#fff"/>'''
 
-def logo(ink, red, title="iTech Solutions"):
+def logo(ink, red, t_red="#C8102E", title="iTech Solutions"):
     # « i » et « ech » dans la couleur du texte, « T » en rouge, le tout épaissi par un contour
     d_i, x = text_path(BOLD, "i", 34, 74, 40, spacing=1.6)
     d_t, x = text_path(BOLD, "T", 34, x, 40, spacing=2.4)
@@ -43,13 +43,13 @@ def logo(ink, red, title="iTech Solutions"):
   <title>{title}</title>
   {mark()}
   <path d="{d_i} {d_ech}" fill="{ink}" stroke="{ink}" stroke-width="{w}" stroke-linejoin="round"/>
-  <path d="{d_t}" fill="{red}" stroke="{red}" stroke-width="{w*2.6}" stroke-linejoin="round"/>
+  <path d="{d_t}" fill="{t_red}" stroke="{t_red}" stroke-width="{w*2.6}" stroke-linejoin="round"/>
   <path d="{d2}" fill="{red}"/>
 </svg>
 '''
 
 open("assets/img/logo.svg", "w").write(logo("#16181D", "#C8102E"))
-open("assets/img/logo-dark.svg", "w").write(logo("#FFFFFF", "#FF6B7E"))
+open("assets/img/logo-dark.svg", "w").write(logo("#FFFFFF", "#FF6B7E", "#E8192C"))
 open("assets/img/favicon.svg", "w").write(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72">
   {mark()}
 </svg>
