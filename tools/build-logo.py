@@ -35,7 +35,7 @@ def mark(red="#C8102E"):
 def logo(ink, red, title="iTech Solutions"):
     # « i » et « ech » dans la couleur du texte, « T » en rouge, le tout épaissi par un contour
     d_i, x = text_path(BOLD, "i", 34, 74, 40, spacing=1.6)
-    d_t, x = text_path(BOLD, "T", 34, x, 40, spacing=1.6)
+    d_t, x = text_path(BOLD, "T", 34, x, 40, spacing=2.4)
     d_ech, _ = text_path(BOLD, "ech", 34, x, 40, spacing=1.6)
     d2, _ = text_path(SEMI, "SOLUTIONS", 15.4, 75, 62, spacing=3.1)
     w = 1.2
@@ -43,7 +43,7 @@ def logo(ink, red, title="iTech Solutions"):
   <title>{title}</title>
   {mark()}
   <path d="{d_i} {d_ech}" fill="{ink}" stroke="{ink}" stroke-width="{w}" stroke-linejoin="round"/>
-  <path d="{d_t}" fill="{red}" stroke="{red}" stroke-width="{w}" stroke-linejoin="round"/>
+  <path d="{d_t}" fill="{red}" stroke="{red}" stroke-width="{w*2.6}" stroke-linejoin="round"/>
   <path d="{d2}" fill="{red}"/>
 </svg>
 '''
