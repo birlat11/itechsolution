@@ -33,12 +33,17 @@ def mark(red="#C8102E"):
   <circle cx="47" cy="37" r="3.2" fill="#fff"/>'''
 
 def logo(ink, red, title="iTech Solutions"):
-    d1, _ = text_path(BOLD, "iTech", 34, 74, 40)
+    # « i » et « ech » dans la couleur du texte, « T » en rouge, le tout épaissi par un contour
+    d_i, x = text_path(BOLD, "i", 34, 74, 40, spacing=1.6)
+    d_t, x = text_path(BOLD, "T", 34, x, 40, spacing=1.6)
+    d_ech, _ = text_path(BOLD, "ech", 34, x, 40, spacing=1.6)
     d2, _ = text_path(SEMI, "SOLUTIONS", 15.4, 75, 62, spacing=3.1)
+    w = 1.2
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 72" role="img" aria-label="{title}">
   <title>{title}</title>
   {mark()}
-  <path d="{d1}" fill="{ink}"/>
+  <path d="{d_i} {d_ech}" fill="{ink}" stroke="{ink}" stroke-width="{w}" stroke-linejoin="round"/>
+  <path d="{d_t}" fill="{red}" stroke="{red}" stroke-width="{w}" stroke-linejoin="round"/>
   <path d="{d2}" fill="{red}"/>
 </svg>
 '''
