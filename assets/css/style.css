@@ -18,11 +18,16 @@ a{color:var(--red)}
 /* Header */
 .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
-.nav img{height:44px;width:auto}
+.brand{display:block;line-height:0}
+.nav img{height:46px;width:auto}
+.nav-actions{display:flex;align-items:center;gap:10px}
 .nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
 .nav ul a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
 .nav ul a:hover{color:var(--red)}
-.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font:inherit;cursor:pointer}
+.menu-toggle{display:none;place-items:center;width:46px;height:46px;background:#fff;border:1px solid var(--line);border-radius:12px;color:var(--ink);cursor:pointer}
+.call{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.call:hover{background:var(--red-dark)}
+.btn-call{display:none}
 
 /* Boutons */
 .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--red);transition:.15s}
@@ -79,7 +84,7 @@ footer h4{color:#fff;margin:0 0 10px}
 .legal{border-top:1px solid #343842;margin-top:32px;padding-top:16px;font-size:.85rem}
 
 /* Assistant IA */
-.ai-fab{position:fixed;right:20px;bottom:20px;z-index:60;background:var(--red);color:#fff;border:0;border-radius:999px;padding:14px 20px;font:700 1rem var(--font);box-shadow:var(--shadow);cursor:pointer}
+.ai-fab{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:8px;background:var(--red);color:#fff;border:0;border-radius:999px;min-height:52px;padding:0 20px;font:700 1rem var(--font);box-shadow:0 8px 24px rgba(200,16,46,.35);cursor:pointer}
 .ai-panel{position:fixed;right:20px;bottom:84px;width:min(380px,calc(100vw - 40px));max-height:70vh;display:none;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 16px 48px rgba(0,0,0,.18);z-index:60;overflow:hidden}
 .ai-panel.open{display:flex}
 .ai-head{background:var(--red);color:#fff;padding:14px 16px;font-weight:700}
@@ -93,10 +98,40 @@ footer h4{color:#fff;margin:0 0 10px}
 .ai-form button{background:var(--red);color:#fff;border:0;border-radius:10px;padding:0 16px;font-weight:700;cursor:pointer}
 .ai-note{font-size:.75rem;color:var(--ink-2);padding:0 12px 10px}
 
+@media(max-width:1024px){.grid-3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:860px){
   .hero-grid,.grid-3,.grid-2,.contact-box,.foot-grid,.values .grid{grid-template-columns:1fr}
-  .menu-toggle{display:block}
-  .nav ul{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;padding:16px 4%;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:grid}
+  .nav{padding:8px 0}
+  .nav img{height:40px}
+  /* Mobile : le numéro devient une icône ronde, le texte est masqué */
+  .call{width:46px;padding:0;justify-content:center}
+  .call-num{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .nav ul{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:0;padding:8px 4% 16px;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08)}
   .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:14px 4px;font-size:1.05rem;border-bottom:1px solid var(--line)}
+  .nav ul li:last-child a{border:0}
+  section{padding:48px 0}
+  .hero{padding:40px 0 36px}
+  .hero-grid{gap:28px}
+  .lead{font-size:1.05rem}
+  .hero-cta{flex-direction:column}
+  .hero-cta .btn{text-align:center;width:100%;padding:14px 22px}
+  .btn-call{display:block}
+  .section-intro{margin-bottom:24px}
+  .values{padding:24px 0}
+  .values .grid{gap:14px}
+  .values strong{font-size:1.1rem}
+  /* Services en liste compacte : icône à gauche, texte à droite */
+  .grid-3 .card{display:grid;grid-template-columns:44px 1fr;column-gap:14px;padding:18px}
+  .grid-3 .card .icon{grid-row:1 / span 2}
+  .grid-3 .card h3{margin:0 0 4px}
+  .contact-box{gap:24px}
+  .foot-grid{gap:24px}
+  .ai-fab span{display:none}
+  .ai-fab{width:56px;height:56px;padding:0;justify-content:center;right:16px;bottom:16px}
+  .ai-panel{right:0;left:0;bottom:0;width:100%;max-height:82vh;border-radius:18px 18px 0 0}
+  .ai-form input{font-size:16px}
 }
+@media(max-width:380px){.nav img{height:34px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

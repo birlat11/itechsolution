@@ -41,8 +41,7 @@
 
   <header class="site-header">
     <div class="container nav">
-      <a href="/" aria-label="ITECH SOLUTIONS, accueil"><img src="assets/img/logo.svg" alt="ITECH SOLUTIONS" width="160" height="44"></a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <a class="brand" href="/" aria-label="ITECH SOLUTIONS, accueil"><img src="assets/img/logo.svg" alt="ITECH SOLUTIONS" width="175" height="50"></a>
       <ul id="menu">
         <li><a href="#services">Services</a></li>
         <li><a href="#securite">Alarme et vidéo</a></li>
@@ -50,7 +49,15 @@
         <li><a href="#partenaires">Partenaires</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <a class="btn btn-primary" href="tel:+33468792061">04 68 79 20 61</a>
+      <div class="nav-actions">
+        <a class="call" href="tel:+33468792061" aria-label="Appeler le 04 68 79 20 61">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.58a1 1 0 0 1-.25 1z"/></svg>
+          <span class="call-num">04 68 79 20 61</span>
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -64,6 +71,7 @@
           <div class="hero-cta">
             <a class="btn btn-primary" href="#contact">Demander un devis</a>
             <a class="btn btn-ghost" href="#services">Voir nos services</a>
+            <a class="btn btn-ghost btn-call" href="tel:+33468792061">Appeler maintenant</a>
           </div>
         </div>
         <aside class="hero-card" aria-label="Pour qui">
@@ -143,7 +151,7 @@
         <!-- À brancher sur le service d'envoi retenu (voir docs/roadmap.md) -->
         <form action="#" method="post">
           <label>Nom<input name="nom" required autocomplete="name"></label>
-          <label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label>
+          <label>Téléphone<input name="tel" type="tel" inputmode="tel" required autocomplete="tel"></label>
           <label>Courriel<input name="email" type="email" autocomplete="email"></label>
           <label>Votre besoin<textarea name="message" required></textarea></label>
           <button class="btn btn-primary" type="submit">Envoyer</button>
@@ -155,14 +163,17 @@
 
   <footer>
     <div class="container foot-grid">
-      <div><img src="assets/img/logo.svg" alt="" width="140" height="39" style="filter:brightness(0) invert(1)"><p>Votre partenaire informatique et technologies dans l'Aude.</p></div>
+      <div><img src="assets/img/logo-dark.svg" alt="ITECH SOLUTIONS" width="175" height="50"><p>Votre partenaire informatique et technologies dans l'Aude.</p></div>
       <div><h4>Contact</h4>5 rue Joliot Curie<br>11150 Bram<br><a href="tel:+33468792061">04 68 79 20 61</a></div>
       <div><h4>Navigation</h4><a href="#services">Services</a><br><a href="#securite">Alarme et vidéo</a><br><a href="#contact">Contact</a></div>
     </div>
     <div class="container legal">© 2026 ITECH SOLUTIONS · <a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></div>
   </footer>
 
-  <button class="ai-fab" id="ai-fab" aria-expanded="false" aria-controls="ai-panel">Une question ?</button>
+  <button class="ai-fab" id="ai-fab" aria-expanded="false" aria-controls="ai-panel" aria-label="Ouvrir l'assistant">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-5 4V6a2 2 0 0 1 1-2z"/></svg>
+    <span>Une question ?</span>
+  </button>
   <div class="ai-panel" id="ai-panel" role="dialog" aria-label="Assistant ITECH SOLUTIONS">
     <div class="ai-head">Assistant ITECH SOLUTIONS<small>Réponses automatiques</small></div>
     <div class="ai-log" id="ai-log" aria-live="polite"></div>

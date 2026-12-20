@@ -1,0 +1,52 @@
+"""Génère assets/img/logo.svg, logo-dark.svg et favicon.svg.
+Le texte est converti en tracés : le logo s'affiche pareil partout, sans police installée.
+Usage : python3 tools/build-logo.py
+"""
+from fontTools.ttLib import TTFont
+from fontTools.pens.svgPathPen import SVGPathPen
+from fontTools.pens.transformPen import TransformPen
+
+FONT_DIR = "/usr/share/fonts/truetype/google-fonts/"
+BOLD = FONT_DIR + "Poppins-Bold.ttf"
+SEMI = FONT_DIR + "Poppins-Medium.ttf"
+
+def text_path(font_path, text, size, x, y, spacing=0.0):
+    f = TTFont(font_path)
+    gs, cmap, upm = f.getGlyphSet(), f.getBestCmap(), f["head"].unitsPerEm
+    k = size / upm
+    d, cx = [], x
+    for ch in text:
+        name = cmap[ord(ch)]
+        pen = SVGPathPen(gs)
+        gs[name].draw(TransformPen(pen, (k, 0, 0, -k, cx, y)))
+        d.append(pen.getCommands())
+        cx += gs[name].width * k + spacing
+    return " ".join(d), cx
+
+SHIELD = "M32 2 L58 11 V34 C58 50 46 62 32 70 C18 62 6 50 6 34 V11 Z"
+def mark(red="#C8102E"):
+    return f'''<path d="{SHIELD}" fill="{red}"/>
+  <circle cx="32" cy="20" r="4.6" fill="#fff"/>
+  <rect x="27.8" y="29" width="8.4" height="25" rx="2.2" fill="#fff"/>
+  <path d="M27.8 46 H20 M36.2 37 H44" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="17" cy="46" r="3.2" fill="#fff"/>
+  <circle cx="47" cy="37" r="3.2" fill="#fff"/>'''
+
+def logo(ink, red, title="iTech Solutions"):
+    d1, _ = text_path(BOLD, "iTech", 34, 74, 40)
+    d2, _ = text_path(SEMI, "SOLUTIONS", 15.4, 75, 62, spacing=3.1)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 72" role="img" aria-label="{title}">
+  <title>{title}</title>
+  {mark()}
+  <path d="{d1}" fill="{ink}"/>
+  <path d="{d2}" fill="{red}"/>
+</svg>
+'''
+
+open("assets/img/logo.svg", "w").write(logo("#16181D", "#C8102E"))
+open("assets/img/logo-dark.svg", "w").write(logo("#FFFFFF", "#FF6B7E"))
+open("assets/img/favicon.svg", "w").write(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72">
+  {mark()}
+</svg>
+''')
+print("ok")

@@ -17,14 +17,16 @@ Règle d'usage : le rouge sert aux actions (boutons, liens, bandeau de valeurs).
 
 ## Typographie
 
-- Titres et texte : Inter (repli : police système)
+- Titres et texte : Inter (repli : police système). Logo : Poppins
 - Titres en gras, interlettrage légèrement resserré
 - Texte courant 16 px minimum, interligne 1,6
 
 ## Logo
 
-`assets/img/logo.svg` : pastille rouge avec le « i » et le « T » en blanc, mot « iTech » en anthracite, « SOLUTIONS » en rouge.
-C'est une proposition de départ. Variantes à produire : fond sombre (blanc), monochrome, favicon (`favicon.svg`, fait), image de partage réseaux sociaux 1200 × 630 (`og-image.png`, à faire).
+Un bouclier rouge (sécurité) contenant un « i » dont les branches forment un circuit (informatique), suivi du mot « iTech » en anthracite et de « SOLUTIONS » en rouge, en capitales espacées. Police : Poppins.
+
+Fichiers : `assets/img/logo.svg` (fond clair), `logo-dark.svg` (fond sombre), `favicon.svg` (bouclier seul). Le texte est converti en tracés : le rendu est identique partout. Pour modifier le logo : `python3 tools/build-logo.py`.
+À faire : image de partage réseaux sociaux 1200 × 630 (`og-image.png`), version monochrome.
 
 ## Composants
 
