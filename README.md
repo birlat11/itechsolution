@@ -36,3 +36,9 @@ python3 -m http.server 8000
 - Équipe à afficher : le site actuel cite Fabrice Moll comme responsable technique, à confirmer
 - Aucun témoignage n'est affiché : le site actuel n'a que du texte factice. À remplacer par de vrais avis clients
 - Horaires d'ouverture, adresse courriel, mentions légales : à fournir
+
+## Déploiement
+
+Chaque push sur `main` publie le site sur GitHub Pages via `.github/workflows/deploy.yml`. Seuls `index.html`, `assets/`, `robots.txt` et `sitemap.xml` sont publiés, pas `docs/`.
+
+Pour utiliser le domaine `itechsolutions.fr` : Settings > Pages > Custom domain, puis modifier les enregistrements DNS chez OVH comme indiqué par GitHub. À ne faire qu'au moment de la bascule, le site actuel reste en ligne d'ici là.
