@@ -34,7 +34,7 @@ Les mots-clés sont des hypothèses. Les valider avec Search Console et un outil
 - Fiche Google Business Profile : nom, adresse, téléphone, horaires, services, photos, identiques au site
 - Zone de service : Aude, villes à lister après validation avec Larbi
 - Avis clients : demander aux clients satisfaits, les afficher sur le site sans les inventer
-- Citations : annuaires locaux, réseau XEFI, BNI Castelnaudary, mêmes nom, adresse et téléphone partout
+- Citations : annuaires locaux, BNI Castelnaudary, mêmes nom, adresse et téléphone partout
 
 ## Contenu
 

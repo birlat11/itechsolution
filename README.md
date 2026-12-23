@@ -1,6 +1,6 @@
 # itechsolution
 
-Refonte complète de [itechsolutions.fr](https://itechsolutions.fr/) — ITECH SOLUTIONS (XEFI Castelnaudary), 5 rue Joliot Curie, 11150 Bram.
+Refonte complète de [itechsolutions.fr](https://itechsolutions.fr/) — ITECH SOLUTIONS, 5 rue Joliot Curie, 11150 Bram.
 
 ## Objectifs
 

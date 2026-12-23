@@ -13,7 +13,7 @@
 | Bordures | Gris trait | `#E5E7EB` |
 
 Contraste calculé : blanc sur `#D4450C` = 4,5:1 (AA, limite basse), blanc sur `#A8340A` = 6,6:1. Sur fond sombre `#16181D` : `#FF6A1A` = 6,2:1.
-Règle d'usage : l'orange sert aux actions (boutons, liens, bandeau de valeurs). Les grands aplats orange restent rares.
+Règle d'usage : l'orange sert aux actions (boutons, liens, icône d'appel). Les grands aplats orange restent rares.
 
 ## Typographie
 
@@ -32,7 +32,6 @@ Fichiers : `assets/img/logo.svg` (fond clair), `logo-dark.svg` (fond sombre), `f
 
 - Boutons : plein orange (action principale), contour orange (secondaire), arrondis complets
 - Cartes : fond blanc, bordure grise, rayon 14 px, ombre légère au survol
-- Bandeau de valeurs : Accueil, Rapidité, Proximité (valeurs de XEFI Castelnaudary)
 - Icônes : à choisir dans un seul jeu, trait uniforme
 
 ## Ton rédactionnel
