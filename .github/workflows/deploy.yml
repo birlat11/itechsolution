@@ -26,7 +26,7 @@ jobs:
       - name: Préparer le site (hors docs et fichiers du dépôt)
         run: |
           mkdir _site
-          cp -r index.html assets robots.txt sitemap.xml _site/
+          cp -r index.html assets robots.txt sitemap.xml maintenance-informatique cybersecurite alarme-videosurveillance _site/
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5
