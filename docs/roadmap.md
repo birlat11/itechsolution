@@ -3,7 +3,7 @@
 ## Étape 1 — Cadrage (fait en partie)
 
 - [x] Audit du site actuel
-- [x] Proposition de charte rouge et de logo
+- [x] Proposition de charte orange et de logo
 - [x] Maquette de la page d'accueil
 - [ ] Validation du logo et des couleurs
 - [ ] Choix de la plateforme (voir décisions)

@@ -24,7 +24,7 @@ def text_path(font_path, text, size, x, y, spacing=0.0):
     return " ".join(d), cx
 
 SHIELD = "M32 2 L58 11 V34 C58 50 46 62 32 70 C18 62 6 50 6 34 V11 Z"
-def mark(red="#C8102E"):
+def mark(red="#D4450C"):
     return f'''<path d="{SHIELD}" fill="{red}"/>
   <circle cx="32" cy="20" r="4.6" fill="#fff"/>
   <rect x="27.8" y="29" width="8.4" height="25" rx="2.2" fill="#fff"/>
@@ -32,8 +32,8 @@ def mark(red="#C8102E"):
   <circle cx="17" cy="46" r="3.2" fill="#fff"/>
   <circle cx="47" cy="37" r="3.2" fill="#fff"/>'''
 
-def logo(ink, red, t_red="#C8102E", title="iTech Solutions"):
-    # « i » et « ech » dans la couleur du texte, « T » en rouge, le tout épaissi par un contour
+def logo(ink, red, t_red="#D4450C", title="iTech Solutions"):
+    # « i » et « ech » dans la couleur du texte, « T » dans la couleur de marque, le tout épaissi par un contour
     d_i, x = text_path(BOLD, "i", 34, 74, 40, spacing=1.6)
     d_t, x = text_path(BOLD, "T", 34, x, 40, spacing=2.4)
     d_ech, _ = text_path(BOLD, "ech", 34, x, 40, spacing=1.6)
@@ -48,8 +48,8 @@ def logo(ink, red, t_red="#C8102E", title="iTech Solutions"):
 </svg>
 '''
 
-open("assets/img/logo.svg", "w").write(logo("#16181D", "#C8102E"))
-open("assets/img/logo-dark.svg", "w").write(logo("#FFFFFF", "#FF6B7E", "#E8192C"))
+open("assets/img/logo.svg", "w").write(logo("#16181D", "#D4450C"))
+open("assets/img/logo-dark.svg", "w").write(logo("#FFFFFF", "#FF9A5C", "#FF6A1A"))
 open("assets/img/favicon.svg", "w").write(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72">
   {mark()}
 </svg>

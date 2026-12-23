@@ -4,7 +4,7 @@ Refonte complète de [itechsolutions.fr](https://itechsolutions.fr/) — ITECH S
 
 ## Objectifs
 
-1. Nouveau logo et identité visuelle, charte rouge
+1. Nouveau logo et identité visuelle, charte orange
 2. Nouvelle interface (UX/UI) : lisible sur mobile, orientée prise de contact
 3. Intégration de l'IA pour le service : assistant en ligne et offre de conseil IA
 4. SEO local et technique : pages par service et par secteur, données structurées, vitesse
@@ -14,7 +14,7 @@ Refonte complète de [itechsolutions.fr](https://itechsolutions.fr/) — ITECH S
 | Chemin | Rôle |
 |---|---|
 | `index.html` | Maquette fonctionnelle de la page d'accueil (HTML/CSS/JS, sans build) |
-| `assets/css/style.css` | Styles, variables de la charte rouge |
+| `assets/css/style.css` | Styles, variables de la charte orange |
 | `assets/js/main.js` | Menu mobile et assistant IA (mode FAQ locale tant que le proxy n'existe pas) |
 | `assets/img/logo.svg`, `favicon.svg` | Proposition de logo, à valider |
 | `docs/audit-site-actuel.md` | Constat sur le site actuel |
